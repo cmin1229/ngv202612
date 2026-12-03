@@ -1,0 +1,7 @@
+../Src/main.c:59:17:DHT11_CyclesElapsed	24	static
+../Src/main.c:70:13:DHT11_DelayUs	24	static
+../Src/main.c:81:12:DHT11_Wait	24	static
+../Src/main.c:99:12:DHT11_Read	72	static,ignoring_inline_asm
+../Src/main.c:173:6:SystemClock_Config	96	static
+../Src/main.c:222:5:main	40	static
+../Src/main.c:287:6:Error_Handler	8	static,ignoring_inline_asm
