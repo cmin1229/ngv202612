@@ -1,0 +1,16 @@
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:142:10:BSP_GetVersion	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:161:6:BSP_LED_Init	2
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:185:6:BSP_LED_DeInit	2
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:204:6:BSP_LED_On	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:216:6:BSP_LED_Off	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:228:6:BSP_LED_Toggle	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:252:6:BSP_PB_Init	4
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:291:6:BSP_PB_DeInit	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:306:10:BSP_PB_GetState	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:713:13:ADCx_MspInit	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:736:13:ADCx_MspDeInit	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:756:26:ADCx_Init	4
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:803:13:ADCx_DeInit	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:818:9:BSP_JOY_Init	2
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:838:6:BSP_JOY_DeInit	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/BSP/STM32G0xx_Nucleo/stm32g0xx_nucleo.c:855:18:BSP_JOY_GetState	12
