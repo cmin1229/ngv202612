@@ -1,0 +1,9 @@
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:84:5:main	6
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:186:6:SystemClock_Config	3
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:233:13:MX_SPI1_Init	2
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:271:13:MX_DMA_Init	1
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:289:13:MX_GPIO_Init	1
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:309:6:HAL_SPI_TxRxCpltCallback	1
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:323:6:HAL_SPI_ErrorCallback	1
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:335:17:Buffercmp	3
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/SPI/SPI_FullDuplex_ComDMA_Master/Src/main.c:356:6:Error_Handler	1
