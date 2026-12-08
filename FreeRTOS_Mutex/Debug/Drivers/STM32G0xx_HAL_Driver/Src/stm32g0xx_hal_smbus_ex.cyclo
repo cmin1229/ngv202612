@@ -1,0 +1,4 @@
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_smbus_ex.c:90:19:HAL_SMBUSEx_EnableWakeUp	3
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_smbus_ex.c:129:19:HAL_SMBUSEx_DisableWakeUp	3
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_smbus_ex.c:194:6:HAL_SMBUSEx_EnableFastModePlus	1
+E:/STM32_TEST/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_smbus_ex.c:221:6:HAL_SMBUSEx_DisableFastModePlus	1

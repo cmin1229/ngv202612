@@ -1,0 +1,7 @@
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/GPIO/GPIO_IR/Src/main.c:81:6:EXTI4_15_IRQHandler	1
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/GPIO/GPIO_IR/Src/main.c:96:22:IR_ReadPin	3
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/GPIO/GPIO_IR/Src/main.c:111:12:IR_MeasurePulse	4
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/GPIO/GPIO_IR/Src/main.c:145:12:IR_Read	25
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/GPIO/GPIO_IR/Src/main.c:226:5:main	2
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/GPIO/GPIO_IR/Src/main.c:292:6:SystemClock_Config	3
+C:/Users/VpaTD/Desktop/STM32_TEST/cmin1229 ngv main STM32CubeG0-master-STM32CubeG0-master/Projects/NUCLEO-G0B1RE/Examples/GPIO/GPIO_IR/Src/main.c:334:6:Error_Handler	1
